@@ -1,0 +1,11 @@
+node_modules/
+backend/.dev.vars
+backend/.wrangler/
+frontend/.env
+frontend/.env.local
+frontend/src/config/env.ts
+frontend/android/.gradle/
+frontend/android/build/
+frontend/android/app/build/
+frontend/android/local.properties
+.DS_Store

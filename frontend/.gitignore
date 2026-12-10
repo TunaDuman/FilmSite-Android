@@ -1,0 +1,24 @@
+# OSX
+.DS_Store
+
+# Android
+*.iml
+.gradle
+/android/local.properties
+/android/.idea
+/android/app/build
+/android/build
+*.apk
+*.aab
+*.keystore
+!debug.keystore
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Environment
+.env
+.env.local
+/src/config/env.ts
